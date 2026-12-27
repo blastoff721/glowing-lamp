@@ -188,17 +188,7 @@
           <li>Only 25 seats from week 2</li>
           <li>Certificate of attendance for everyone who attends all ten sessions</li>
         </ul>
-        <div class="card rules" id="rules">
-          <h3>Refunds and recording</h3>
-          <ul>
-            <li><strong>Full series:</strong> refundable until the first paid session starts, on Tuesday 19 January 2027 at 8:30 PM CET.</li>
-            <li><strong>Pay by week:</strong> refundable until the first session of the week you paid for starts.</li>
-            <li><strong>After that:</strong> no refunds, because your seat is one of only 25 and is held for you. There is no 14-day right of withdrawal, as these are live leisure events on fixed dates (section 312g(2) no. 9 of the German Civil Code).</li>
-            <li><strong>If we cancel a session:</strong> we move it to a buffer slot. If we cannot, we refund that session.</li>
-            <li><strong>Recording:</strong> recording the sessions or sharing our video content is not allowed.</li>
-          </ul>
-          <p>For any question about fees or refunds, email <a href="mailto:team.itihaasa@gmail.com">team.itihaasa@gmail.com</a>.</p>
-        </div>
+        <p class="center contact-line">For refunds, please refer to our <a href="/refundpolicy">Refund Policy</a>.</p>
         <p class="center contact-line">Other questions? Write to <a href="mailto:team.itihaasa@gmail.com">team.itihaasa@gmail.com</a> or message us on <a href="https://wa.me/917498421623" target="_blank" rel="noopener">WhatsApp</a>.</p>
       </div>
     </section>
@@ -225,13 +215,22 @@
             <input id="r-wa" name="whatsapp" type="tel" autocomplete="tel" required maxlength="25" placeholder="+49" aria-describedby="r-wa-h" />
             <p class="field-hint" id="r-wa-h">For event updates and the interaction group. Include your country code.</p>
           </div>
+          <div class="field">
+            <label for="r-city">City</label>
+            <input id="r-city" name="city" autocomplete="address-level2" required maxlength="80" />
+          </div>
+          <div class="field">
+            <label for="r-country">Country</label>
+            <input id="r-country" name="country" autocomplete="country-name" required maxlength="60" />
+            <p class="field-hint">Where you are based now.</p>
+          </div>
           <fieldset class="plans">
             <legend>How would you like to join?</legend>
             <label class="plan"><input type="radio" name="plan" value="full" required /><span><b>Full series <em>Save €10</em></b><small>Weeks 2 to 5, €3.75 per session</small></span><span class="plan-price"><s><span class="sr-only">Usual price </span>€40</s> €30</span></label>
             <label class="plan"><input type="radio" name="plan" value="week" /><span><b>Pay by week</b><small>Weeks 2 to 5, €5 per session</small></span><span class="plan-price">€10 <small>a week</small></span></label>
             <label class="plan"><input type="radio" name="plan" value="free" checked /><span><b>Free week only</b><small>Sessions 1 and 2</small></span><span class="plan-price">Free</span></label>
           </fieldset>
-          <label class="agree"><input type="checkbox" name="rules" value="yes" required /><span>I agree to the <a href="#rules">refund and recording rules</a>. Paid seats are refundable only until the paid sessions start.</span></label>
+          <label class="agree"><input type="checkbox" name="rules" value="yes" required /><span>I agree to the <a href="/refundpolicy" target="_blank">Refund Policy</a> and will not record or share the sessions.</span></label>
           <p class="form-error" id="form-error" role="alert"></p>
           <button class="btn btn-primary" type="submit">Submit</button>
           <p class="secure">See our <a href="/privacypolicy">Privacy Policy</a> and <a href="/refundpolicy">Refund Policy</a>.</p>
