@@ -304,3 +304,9 @@ legend { font: 600 12px/1.4 var(--mono); letter-spacing: 0.14em; text-transform:
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Four menu items: tighten the header on small tablets */
+@media (min-width: 721px) and (max-width: 900px) {
+  .nav { gap: 0; }
+  .nav a { padding: 8px 9px; font-size: 13px; letter-spacing: 0.02em; white-space: nowrap; }
+}
